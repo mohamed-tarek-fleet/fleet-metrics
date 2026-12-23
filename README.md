@@ -19,7 +19,7 @@ and the numbers land where they belong.
 
 ```bash
 python3 demo.py                 # full report on synthetic data
-python3 -m unittest -v          # 25 tests
+python3 -m unittest -v          # 35 tests
 ```
 
 Python 3.10 or newer. No third-party packages, no build step.
@@ -115,6 +115,7 @@ print(fuel.l_per_100km)
 | `sample_data.py` | seeded synthetic fleet, with the mistakes planted on purpose |
 | `demo.py` | the report |
 | `test_fleet_metrics.py` | 25 tests, standard library `unittest` |
+| `test_edge_cases.py` | 10 more: shuffled logs, empty logs, reset odometers, band edges, narrowed due-soon windows |
 
 ## About the data
 
