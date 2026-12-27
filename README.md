@@ -1,5 +1,7 @@
 # fleet-metrics
 
+[![tests](https://github.com/mohamed-tarek-fleet/fleet-metrics/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamed-tarek-fleet/fleet-metrics/actions/workflows/tests.yml)
+
 Small, dependency-free Python for the questions a fleet manager asks every
 month: how far did each vehicle actually go, what did a kilometre cost, what is
 due for service, and which papers are about to lapse.
