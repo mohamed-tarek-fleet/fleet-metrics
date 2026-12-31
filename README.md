@@ -21,7 +21,7 @@ and the numbers land where they belong.
 
 ```bash
 python3 demo.py                 # full report on synthetic data
-python3 -m unittest -v          # 38 tests
+python3 -m unittest -v          # 42 tests
 ```
 
 Python 3.10 or newer. No third-party packages, no build step.
@@ -119,6 +119,7 @@ print(fuel.l_per_100km)
 | `test_fleet_metrics.py` | 25 tests, standard library `unittest` |
 | `test_edge_cases.py` | 10 more: shuffled logs, empty logs, reset odometers, band edges, narrowed due-soon windows |
 | `test_demo_smoke.py` | 3: the demo runs and prints every section |
+| `test_audit_limits.py` | 4: the stuck and km-per-day thresholds, and their boundaries |
 
 ## About the data
 

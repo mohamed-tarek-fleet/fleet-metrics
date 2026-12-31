@@ -146,7 +146,7 @@ def audit_readings(
 
         if same_vehicle and reading.odometer_km == same_vehicle[-1].odometer_km:
             streak = 1
-            for previous in reversed(same_vehicle[:-1]):
+            for previous in reversed(same_vehicle):
                 if previous.odometer_km == reading.odometer_km:
                     streak += 1
                 else:
